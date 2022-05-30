@@ -4,17 +4,23 @@ See ESPHome's documentation on the [sensor](https://esphome.io/web-api/index.htm
 
 ## Get Actual Desk Height
 
+See [Sensor](https://esphome.io/web-api/index.html#sensor)
+
 ```
 GET /sensor/desk_height
 ```
 
 ## Get Target Desk Height
 
+See [Number](https://esphome.io/web-api/index.html#number)
+
 ```
 GET /number/target_desk_height
 ```
 
 ## Set Target Desk Height
+
+See [Number](https://esphome.io/web-api/index.html#number)
 
 ```
 POST /number/target_desk_height/set?value=the_value_to_set
