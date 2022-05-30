@@ -1,0 +1,19 @@
+The stock firmware enables ESPHome's [Web Server](https://esphome.io/components/web_server.html) component, which in turn enables an [HTTP API](https://esphome.io/web-api/index.html). Since the stock firmware exposes a sensor for reporting the current desk height, and a number to set the target height, you can use these simple HTTP endpoints to write your integrations:
+
+## Get Actual Desk Height
+
+```
+GET /sensor/desk_height
+```
+
+## Get Target Desk Height
+
+```
+GET /number/target_desk_height
+```
+
+## Set Target Desk Height
+
+```
+POST /number/target_desk_height/set?value=the_value_to_set
+```
