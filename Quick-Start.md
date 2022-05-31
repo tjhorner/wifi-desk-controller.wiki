@@ -8,4 +8,4 @@ Alternatively, you can [flash the stock firmware](https://shop.horner.tj/things/
 
 ## No.
 
-[Flash the stock firmware through your web browser.](https://shop.horner.tj/things/desk-controller/setup/stock
+[Flash the stock firmware through your web browser.](https://shop.horner.tj/things/desk-controller/setup/stock)
