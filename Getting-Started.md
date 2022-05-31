@@ -1,0 +1,35 @@
+# Step 1: Choose Your Ecosystem
+
+Since this is open hardware, you can choose to flash whatever firmware you want, and therefore use any ecosystem you'd like. However, you'll have the best experience with Home Assistant + ESPHome, since ready-made configurations and components are officially provided. If you're using something other than Home Assistant, you're still in luck! There are guides (soon) for other platforms, though they are considered unofficial and community-supported.
+
+The rest of this page will assume you are using Home Assistant and will walk you through either flashing the stock ESPHome-based firmware, or building your own config with the official ESPHome component for this project.
+
+# Step 2: Flash Firmware
+
+Since there's no firmware on the board by default, you will need to install some. There are two ways you can do this: flash the stock firmware, or use ESPHome to make your own config.
+
+## Option 1: Stock Firmware
+
+The stock firmware is based on ESPHome, pre-compiled, and easy to flash. It's a great option if you don't have ESPHome readily-installed on your machine, but provides less flexibility than writing your own config. If you use the stock firmware, you get these features out of the box:
+
+- [Native ESPHome API](https://esphome.io/components/api.html)
+  - This allows Home Assistant to natively adopt the device and add it as an integration, without any configuration
+- [Web Server](https://esphome.io/components/web_server.html)
+  - Provides a web UI and HTTP API; useful for writing your own integrations or operating headless
+  - [[API Documentation|HTTP API]]
+- [OTA Updates](https://esphome.io/components/ota.html)
+  - If you ever decide to write your own ESPHome config, you can easily update the board with your new firmware
+
+You can flash the stock firmware to your board [here](https://shop.horner.tj/things/desk-controller/setup/stock). If you need to connect to an MQTT broker or require further customization, you will need to write your own config.
+
+## Option 2: ESPHome Config
+
+Writing your own ESPHome config lets you customize the firmware to meet your needs. You can find a tool which generates a boilerplate config [here](https://shop.horner.tj/things/desk-controller/setup/config). You can use it as the basis for your own config, or learn how it works at [this repo](https://github.com/tjhorner/esphome-standing-desk).
+
+# Step 3: Add to Home Assistant
+
+After the firmware is installed, you need to add it to Home Assistant. HA should automatically discover the device and offer to add it as an integration. If it doesn't, go to Integrations in Settings, then add an ESPHome integration -- the IP address should be standing-desk.local (or whatever your local domain is).
+
+# Step 4: Questions?
+
+If you have additional questions or just need help setting the board up with your home automation system, email me and I'll do my best to help out! My email is [tj@tjtjtj.tj](mailto:tj@tjtjtj.tj).
