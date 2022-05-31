@@ -28,10 +28,16 @@ You can flash the stock firmware to your board [here](https://shop.horner.tj/thi
 
 Writing your own ESPHome config lets you customize the firmware to meet your needs. You can find a tool which generates a boilerplate config [here](https://shop.horner.tj/things/desk-controller/setup/config). You can use it as the basis for your own config, or learn how it works at [this repo](https://github.com/tjhorner/esphome-standing-desk).
 
-# Step 3: Add to Home Assistant
+# Step 3: Plug it in
 
-After the firmware is installed, you need to add it to Home Assistant. HA should automatically discover the device and offer to add it as an integration. If it doesn't, go to Integrations in Settings, then add an ESPHome integration -- the IP address should be standing-desk.local (or whatever your local domain is).
+Once the firmware is flashed, you can plug the device into your desk. Make sure to unplug the micro USB cable if you have it plugged in!
 
-# Step 4: Questions?
+First, plug an RJ45 (standard ethernet) cable into the keypad that came with your desk (which jack you plug it into does not matter). Then, with a second cable, plug the device into the desk itself. Your desk may briefly lower or raise; this is normal during first startup and won't happen again unless power is lost.
+
+# Step 4: Add to Home Assistant
+
+Home Assistant should automatically discover the device and offer to add it as an integration. If it doesn't, go to Integrations in Settings, then add an ESPHome integration -- the IP address should be standing-desk.local (or whatever your local domain is).
+
+# Step 5: Questions?
 
 If you have additional questions or just need help setting the board up with your home automation system, email me and I'll do my best to help out! My email is [tj@tjtjtj.tj](mailto:tj@tjtjtj.tj).
