@@ -1,1 +1,1 @@
-Welcome to the wifi-desk-controller wiki!
+Hello, welcome! If you just received your WiFi Desk Controller, you should probably check out [[Getting Started]], which is more detailed, or [[Quick Start]] if you want to get set up very quickly and you already have knowledge of how ESPHome works.
