@@ -1,4 +1,4 @@
-There is no custom Home Assistant card for this (yet), but you can use this YAML:
+There is no custom Home Assistant card for this (yet), but you can use this YAML on your dashboard:
 
 ```yaml
 type: entities
