@@ -1,4 +1,4 @@
-# My desk uncontrollably lowers or raises when the board is plugged in! Help??
+## My desk uncontrollably lowers or raises when the board is plugged in! Help??
 
 This can happen if the firmware is not properly configured or installed. Make sure you followed the [[Getting Started]] guide and that you have the correct firmware for your desk brand.
 
