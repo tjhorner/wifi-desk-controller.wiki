@@ -38,6 +38,8 @@ First, plug an RJ45 (standard ethernet) cable into the keypad that came with you
 
 Home Assistant should automatically discover the device and offer to add it as an integration. If it doesn't, go to Integrations in Settings, then add an ESPHome integration -- the IP address should be `standing-desk.local` (or whatever your local domain is).
 
+You can also add the [[Home Assistant Card]] to your dashboard for easy control.
+
 # Step 5: Questions?
 
 If you have additional questions or just need help setting the board up with your home automation system, email me and I'll do my best to help out! My email is [tj@tjtjtj.tj](mailto:tj@tjtjtj.tj).
