@@ -46,4 +46,4 @@ You can also add the [[Home Assistant Card]] to your dashboard for easy control.
 
 # Step 5: Questions?
 
-If you have additional questions or just need help setting the board up with your home automation system, email me and I'll do my best to help out! My email is [tj@tjtjtj.tj](mailto:tj@tjtjtj.tj).
+If you have additional questions or just need help setting the board up with your home automation system, first check [[Troubleshooting]]. If your problem is not listed there, email me and I'll do my best to help out! My email is [tj@tjtjtj.tj](mailto:tj@tjtjtj.tj).
