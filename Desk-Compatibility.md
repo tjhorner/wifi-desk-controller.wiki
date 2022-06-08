@@ -7,7 +7,7 @@ These desks are verified to be compatible with this project:
 
 ## Verifying a New Desk
 
-If your desk is not listed above, you can follow these steps to check if it is possibly compatible.
+If your desk is not listed above, you can follow these steps to check if it is possibly compatible. If it is, then I can add it to the verified desks list and start providing stock firmware for it. Thank you in advance for helping this community effort!
 
 ### Physical & Electrical Compatibility
 
