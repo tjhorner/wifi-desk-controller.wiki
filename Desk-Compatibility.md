@@ -18,7 +18,7 @@ First, it needs to be physically and electrically compatible:
 
 The first requirement is easy enough to verify visually, but the second isn't quite as easy without an RJ45 breakout + a multimeter. You can get RJ45 breakout boards [for very cheap](https://www.amazon.com/Treedix-Connector-Breakout-Compatible-Unassambled/dp/B08HGS5G8N), and I assume you probably already have a multimeter if you're interested in this project :)
 
-> If you've verified the physical and electrical compatibility of your desk and need a WiFi Desk Controller, hit me up on Twitter (@tjhorner) or email (tj@tjtjtj.tj) and I will gladly send you one for free! (Just pay shipping.)
+> If you've verified the physical and electrical compatibility of your desk and need a WiFi Desk Controller to test the firmware, hit me up on Twitter (@tjhorner) or email (tj@tjtjtj.tj) and I will gladly send you one for free! (Just pay shipping.)
 
 ### Protocol Compatibility
 
