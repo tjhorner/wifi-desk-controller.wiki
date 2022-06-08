@@ -39,4 +39,21 @@ Don't hesitate to reach out if you need help! There is a [dedicated discussion c
 
 Here are some resources I've gathered from reverse engineering previous desks; they may be helpful.
 
-TK
+#### RJ45 Pinout
+
+| RJ45 Pin | Board Label | GPIO Pin | UPLIFT V2 Purpose |
+| --- | --- | --- | --- |
+| 1 | D1 | 5 | M Button |
+| 2 | D2 | 4 | Serial RX (from desk) |
+| 3 | N/A (GND) | N/A (GND) | GND |
+| 4 | D5 | 14 | Serial TX (to desk) |
+| 5 | N/A (+5V) | N/A (+5V) | +5V |
+| 6 | D6 | 12 | Memory Recall |
+| 7 | D7 | 13 | Move Up |
+| 8 | D8 | 15 | Move Down |
+
+#### Helpful Repos
+
+https://github.com/phord/Jarvis
+
+https://github.com/rmcgibbo/Jarvis
