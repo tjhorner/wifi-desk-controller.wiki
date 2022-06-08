@@ -26,7 +26,7 @@ Once you have verified the physical and electrical compatibility, we now need to
 
 Currently, there are 2 protocol decoders implemented in the firmware, and each is named after the first desk they were discovered on. There is a good chance that one of these will work with your desk, so you may wish to try each to see if they work. The easiest way to do this is by [flashing the stock firmware](https://shop.horner.tj/things/desk-controller/setup/stock) for each currently-verified desk.
 
-If one of these works for you, that's great! Please let me know by [opening an issue](https://github.com/tjhorner/wifi-desk-controller/issues/new), making sure to include your desk's brand/model, and which config worked for you. I will add it to the verified desks list and start providing a stock firmware for it.
+If one of these works for you, that's great! Please let me know by [opening an issue](https://github.com/tjhorner/wifi-desk-controller/issues/new?assignees=tjhorner&labels=new+desk&template=new_desk.yaml&title=New+Desk+Request%3A+), making sure to include your desk's brand/model, and which config worked for you. I will add it to the verified desks list and start providing a stock firmware for it.
 
 If none of them work for you, then you will need to do a bit of reverse engineering to find out how your desk communicates with its keypad. Unfortunately, there's no straightforward instructions on how to do this due to the nature of it, but you can look at the various decoder implementations to get an idea of where to start:
 
