@@ -1,3 +1,5 @@
-Hello, welcome! If you just received your WiFi Desk Controller, you should probably check out [[Getting Started]], which is more detailed, or [[Quick Start]] if you want to get set up very quickly and you already have knowledge of how ESPHome works.
+Hello, welcome!
 
-If you are building a custom integration for an unofficially-supported platform, the [[HTTP API]] documentation may be useful.
+- If you just got your WiFi Desk Controller, check out [[Getting Started]] or [[Quick Start]]
+- Need help? See [[Troubleshooting]]
+- Do you have a desk that's not verified-compatible, but want to check if it is? Head to [[Desk Compatibility]]
