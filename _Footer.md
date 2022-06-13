@@ -1,1 +1,1 @@
-Useful pages: [[Getting Started]] &bull; [[FAQ]] &bull; [[Troubleshooting]]
+Useful pages: [[Getting Started]] &bull; [[FAQ]] &bull; [[Troubleshooting]] &bull; [Support Forum](https://github.com/tjhorner/wifi-desk-controller/discussions/categories/support)
