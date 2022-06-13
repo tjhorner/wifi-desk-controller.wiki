@@ -1,1 +1,1 @@
-Useful pages: [[Getting Started]] &bull; [[Troubleshooting]]
+Useful pages: [[Getting Started]] &bull; [[FAQ]] &bull; [[Troubleshooting]]
