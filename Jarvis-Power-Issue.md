@@ -1,0 +1,10 @@
+There is an issue with v1 of the board with specific Jarvis desks that manifests itself as an issue when plugging in the board to the control box, tracked in issue #6. There is a permanent fix coming in v2 of the board ([sign up here](https://forms.gle/ariX5WWevkEezXNK6) if you want to help test it out when the time comes), but there are workarounds for v1.
+
+To get the board working with your Fully Jarvis desk, follow these steps:
+
+1. Flash the firmware as described in [[Getting Started]].
+2. Plug the board into USB power.
+3. While still plugged into USB power, plug the board into the desk's control box.
+4. Unplug from USB power.
+
+The board should successfully boot and connect to your WiFi network.
