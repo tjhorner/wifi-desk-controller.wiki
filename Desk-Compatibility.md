@@ -3,7 +3,7 @@
 These desks are verified to be compatible with this project:
 
 - UPLIFT v2
-- Fully Jarvis
+- Fully Jarvis, [[with caveats|Jarvis Power Issue]]
 
 ## Verifying a New Desk
 
