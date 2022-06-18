@@ -1,4 +1,4 @@
-There is an issue with v1 of the board with specific Jarvis desks that manifests itself as an issue when plugging in the board to the control box, tracked in issue #6. There is a permanent fix coming in v2 of the board ([sign up here](https://forms.gle/ariX5WWevkEezXNK6) if you want to help test it out when the time comes), but there are workarounds for v1.
+There is an issue with v1 of the board with specific Jarvis desks that manifests itself as an issue when plugging in the board to the control box, tracked in issue [#6](https://github.com/tjhorner/wifi-desk-controller/issues/6). There is a permanent fix coming in v2 of the board ([sign up here](https://forms.gle/ariX5WWevkEezXNK6) if you want to help test it out when the time comes), but there are workarounds for v1.
 
 To get the board working with your Fully Jarvis desk, follow these steps:
 
