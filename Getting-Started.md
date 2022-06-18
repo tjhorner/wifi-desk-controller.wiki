@@ -10,8 +10,6 @@ The rest of this page will assume you are using Home Assistant and will walk you
 
 # Step 2: Flash Firmware
 
-> ⚠️ Make sure to unplug the board from the desk before plugging in via micro USB.
-
 Since there's no firmware on the board by default, you will need to install some. There are two ways you can do this: flash the stock firmware, or use ESPHome to make your own config.
 
 ## Option 1: Stock Firmware
@@ -33,8 +31,6 @@ You can flash the stock firmware to your board [here](https://shop.horner.tj/thi
 Writing your own ESPHome config lets you customize the firmware to meet your needs. You can find a tool which generates a boilerplate config [here](https://shop.horner.tj/things/desk-controller/setup/config). You can use it as the basis for your own config, or learn how it works at [this repo](https://github.com/tjhorner/esphome-standing-desk).
 
 # Step 3: Plug it in
-
-> ⚠️ Make sure to unplug the board from the micro USB before plugging in to the desk.
 
 Once the firmware is flashed, you can plug the device into your desk.
 
