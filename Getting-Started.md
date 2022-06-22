@@ -2,7 +2,7 @@
 
 Prefer to watch a video instead? See the [quick start video](https://youtu.be/zmiqXliCb_M).
 
-Do you have a kit? See the [[Kit Soldering Instructions]].
+Did you order a kit? See the [[Kit Soldering Instructions]].
 
 # Step 1: Choose Your Ecosystem
 
