@@ -2,6 +2,8 @@
 
 Prefer to watch a video instead? See the [quick start video](https://youtu.be/zmiqXliCb_M).
 
+Do you have a kit? See the [[Kit Soldering Instructions]].
+
 # Step 1: Choose Your Ecosystem
 
 Since this is open hardware, you can choose to flash whatever firmware you want, and therefore use any ecosystem you'd like. However, you'll have the best experience with Home Assistant + ESPHome, since ready-made configurations and components are officially provided. If you're using something other than Home Assistant, you're still in luck! There are guides (soon) for other platforms, though they are considered unofficial and community-supported.
