@@ -47,3 +47,7 @@ Once you have soldered the shield onto the board, you can solder each of the pin
 ## Step 4: Insert D1 Mini
 
 Place the D1 Mini into the receptacle headers, making sure to orient it correctly; the micro USB port should be closer to the edge of the board. See the silkscreen if you are confused — it has the outline of a D1 Mini in the correct orientation.
+
+## Step 5: Flash Firmware
+
+Once you are done soldering, you can refer to the [[Getting Started]] guide for the rest of the process.
