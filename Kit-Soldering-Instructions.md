@@ -44,6 +44,6 @@ Unplug the D1 Mini if it is plugged in (it just makes soldering the jacks easier
 
 Once you have soldered the shield onto the board, you can solder each of the pins.
 
-## Step 4: Plug in D1 Mini
+## Step 4: Insert D1 Mini
 
 Place the D1 Mini into the receptacle headers, making sure to orient it correctly; the micro USB port should be closer to the edge of the board. See the silkscreen if you are confused — it has the outline of a D1 Mini in the correct orientation.
