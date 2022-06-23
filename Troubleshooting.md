@@ -12,7 +12,9 @@ This should be fixed in a future release of the stock firmware, though.
 
 ## My desk occasionally lowers or raises slightly.
 
-This is indicative of a power issue, since this only happens when the ESP8266 module initially starts up, and the GPIO pins are in an indeterminate state. The most likely cause of this issue is that your desk's control box is unable to supply enough current for the D1 Mini, so the best solution in this case is to keep the micro USB cable plugged into power during usage. (The "Safety" section of the paper getting started guide warns against this, but further inspection of the D1 Mini schematic reveals that a diode sits between VBUS and the +5V line, so it is entirely safe.)
+This is indicative of a power issue, since this only happens when the ESP8266 module initially starts up, and the GPIO pins are in an indeterminate state. The most likely cause of this issue is that your desk's control box is unable to supply enough current for the D1 Mini, so the best solution in this case is to keep the micro USB cable plugged into power during usage.
+
+(The "Safety" section on early versions of the paper getting started guide warns against this, but further inspection of the D1 Mini schematic reveals that a diode sits between VBUS and the +5V line, so it is entirely safe.)
 
 ## The "Desk Height" sensor is "Unknown" / My desk raises to max height whenever I change the target height
 
