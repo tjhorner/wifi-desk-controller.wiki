@@ -6,6 +6,6 @@ To get the board working with your Fully Jarvis desk, follow these steps:
 2. Plug the board into USB power.
 3. While still plugged into USB power, plug the board into the desk's control box.
     - I know this is what contrary to the paper getting started guide says — it's safe though, don't worry!
-4. Unplug from USB power.
+4. Keep USB power plugged in during usage if you experience further issues.
 
 The board should successfully boot and connect to your WiFi network. Also note that if the board loses power, you will need to repeat this process again. It might be worthwhile to keep the board plugged into USB power if you experience this often.
