@@ -10,6 +10,10 @@ wifi:
 
 This should be fixed in a future release of the stock firmware, though.
 
+## My desk occasionally lowers or raises slightly.
+
+This is indicative of a power issue, since this only happens when the ESP8266 module initially starts up, and the GPIO pins are in an indeterminate state. The most likely cause of this issue is that your desk's control box is unable to supply enough current for the D1 Mini, so the best solution in this case is to keep the micro USB cable plugged into power during usage. (The "Safety" section of the paper getting started guide warns against this, but further inspection of the D1 Mini schematic reveals that a diode sits between VBUS and the +5V line, so it is entirely safe.)
+
 ## The "Desk Height" sensor is "Unknown" / My desk raises to max height whenever I change the target height
 
 This means the board is unable to determine the current height of your desk. One of the differences between the stock firmwares is the protocol decoder each uses. The protocol decoders were named after the first desk they were found in, but some desk models will use a different protocol (i.e., a Fully Jarvis desk may use the protocol from an Uplift v2 desk).
