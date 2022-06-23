@@ -1,3 +1,10 @@
+# Table of Contents
+
+- [I have a hidden network and the stock firmware won't connect.](#i-have-a-hidden-network-and-the-stock-firmware-wont-connect)
+- [My desk occasionally lowers or raises slightly.](#my-desk-occasionally-lowers-or-raises-slightly)
+- [The "Desk Height" sensor is "Unknown" / My desk raises to max height whenever I change the target height](#the-desk-height-sensor-is-unknown--my-desk-raises-to-max-height-whenever-i-change-the-target-height)
+- [My desk uncontrollably lowers or raises when the board is plugged in! Help??](#my-desk-uncontrollably-lowers-or-raises-when-the-board-is-plugged-in-help)
+
 ## I have a hidden network and the stock firmware won't connect.
 
 This is a known issue with the stock firmware, but can be solved by writing your own ESPHome config and using the `fast_connect` option under the `wifi` config, i.e.:
