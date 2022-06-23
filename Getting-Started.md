@@ -40,7 +40,7 @@ Once the firmware is flashed, you can plug the device into your desk.
 
 First, plug an RJ45 (standard ethernet) cable into the keypad that came with your desk (which jack you plug it into does not matter). Then, with a second cable, plug the device into the desk itself. Your desk may briefly lower or raise when plugged in; this is normal during first startup and won't happen again unless power is lost.
 
-If your desk's control box cannot supply enough current for the board, you may need to keep the micro USB cable plugged in. See [[this troubleshooting section|Troubleshooting#my-desk-occasionally-lowers-or-raises-slightly]] for more information.
+If your desk's control box cannot supply enough current for the board, you may need to keep the micro USB cable plugged in during usage. See [[this troubleshooting section|Troubleshooting#my-desk-occasionally-lowers-or-raises-slightly]] for more information.
 
 # Step 4: Add to Home Assistant
 
