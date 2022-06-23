@@ -36,7 +36,7 @@ Writing your own ESPHome config lets you customize the firmware to meet your nee
 
 Once the firmware is flashed, you can plug the device into your desk.
 
-> If you are using a Fully Jarvis desk, please read [[Jarvis Power Issue]].
+> If you are using a Fully Jarvis desk or are experiencing other power issues, please read [[Jarvis Power Issue]].
 
 First, plug an RJ45 (standard ethernet) cable into the keypad that came with your desk (which jack you plug it into does not matter). Then, with a second cable, plug the device into the desk itself. Your desk may briefly lower or raise when plugged in; this is normal during first startup and won't happen again unless power is lost.
 
