@@ -23,7 +23,7 @@ The rest of this page will assume you are using Home Assistant and will walk you
     - **Password**: `hunter2hunter2`
 3. Your device should automatically navigate to the setup page, but if it doesn't, manually go to 192.168.4.1 in a browser.
 4. Select your WiFi network and enter credentials.
-5. Skip to step 3.
+5. Skip to [step 3 of this guide](#step-3-plug-it-in).
 
 </details>
 
