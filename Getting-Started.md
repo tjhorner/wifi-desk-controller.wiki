@@ -12,6 +12,21 @@ The rest of this page will assume you are using Home Assistant and will walk you
 
 # Step 2: Flash Firmware
 
+> **Note:** If you ordered your board with pre-flashed firmware, you don't need to complete this step. Just connect it to WiFi as described below.
+
+<details>
+<summary>Pre-Flashed Firmware Setup</summary>
+
+1. Plug the board into power with the micro USB cable.
+2. Connect your phone/laptop to the ad-hoc network.
+    - **SSID**: `Standing Desk Controller`
+    - **Password**: `hunter2hunter2`
+3. Your device should automatically navigate to the setup page, but if it doesn't, manually go to 192.168.4.1 in a browser.
+4. Select your WiFi network and enter credentials.
+5. Skip to step 3.
+
+</details>
+
 Since there's no firmware on the board by default, you will need to install some. There are two ways you can do this: flash the stock firmware, or use ESPHome to make your own config.
 
 ## Option 1: Stock Firmware
